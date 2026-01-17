@@ -1,0 +1,2 @@
+('Image', 'Object_Class', 'upperLeftX', 'upperLeftY', 'upperRightX', 'upperRightY', 'lowerRightX', 'lowerRightY', 'lowerLeftX', 'lowerLeftY')
+1076.jpg, 0, 199.5812, 74.3744, 508.3101, 74.3744, 508.3101, 383.8384, 199.5812, 383.8384

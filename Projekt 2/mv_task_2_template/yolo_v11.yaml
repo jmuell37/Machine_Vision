@@ -1,0 +1,6 @@
+train: dataset/training/images
+val: dataset/validation/images
+test: dataset/test/images
+
+nc: 2
+names: ['OK', 'NOK']

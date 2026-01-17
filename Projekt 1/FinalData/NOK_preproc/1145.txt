@@ -1,0 +1,2 @@
+('Image', 'Object_Class', 'upperLeftX', 'upperLeftY', 'upperRightX', 'upperRightY', 'lowerRightX', 'lowerRightY', 'lowerLeftX', 'lowerLeftY')
+1145.jpg, 1, 181.9395, 47.9119, 414.9564, 47.9119, 414.9564, 397.8047, 181.9395, 397.8047
